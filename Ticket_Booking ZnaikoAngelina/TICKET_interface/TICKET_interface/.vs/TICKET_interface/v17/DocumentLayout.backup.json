@@ -1,0 +1,245 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\znaik\\source\\repos\\TICKET_interface\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{35E7A2BB-9766-46E8-82BD-816F5031A8F3}|TICKET_interface\\TICKET_interface.csproj|c:\\users\\znaik\\source\\repos\\ticket_interface\\ticket_interface\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35E7A2BB-9766-46E8-82BD-816F5031A8F3}|TICKET_interface\\TICKET_interface.csproj|solutionrelative:ticket_interface\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35E7A2BB-9766-46E8-82BD-816F5031A8F3}|TICKET_interface\\TICKET_interface.csproj|C:\\Users\\znaik\\source\\repos\\TICKET_interface\\ticket_interface\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{35E7A2BB-9766-46E8-82BD-816F5031A8F3}|TICKET_interface\\TICKET_interface.csproj|solutionrelative:ticket_interface\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35E7A2BB-9766-46E8-82BD-816F5031A8F3}|TICKET_interface\\TICKET_interface.csproj|C:\\Users\\znaik\\source\\repos\\TICKET_interface\\ticket_interface\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35E7A2BB-9766-46E8-82BD-816F5031A8F3}|TICKET_interface\\TICKET_interface.csproj|solutionrelative:ticket_interface\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35E7A2BB-9766-46E8-82BD-816F5031A8F3}|TICKET_interface\\TICKET_interface.csproj|C:\\Users\\znaik\\source\\repos\\TICKET_interface\\ticket_interface\\bookingsystem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35E7A2BB-9766-46E8-82BD-816F5031A8F3}|TICKET_interface\\TICKET_interface.csproj|solutionrelative:ticket_interface\\bookingsystem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35E7A2BB-9766-46E8-82BD-816F5031A8F3}|TICKET_interface\\TICKET_interface.csproj|C:\\Users\\znaik\\source\\repos\\TICKET_interface\\ticket_interface\\database.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35E7A2BB-9766-46E8-82BD-816F5031A8F3}|TICKET_interface\\TICKET_interface.csproj|solutionrelative:ticket_interface\\database.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35E7A2BB-9766-46E8-82BD-816F5031A8F3}|TICKET_interface\\TICKET_interface.csproj|C:\\Users\\znaik\\source\\repos\\TICKET_interface\\ticket_interface\\ticket.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35E7A2BB-9766-46E8-82BD-816F5031A8F3}|TICKET_interface\\TICKET_interface.csproj|solutionrelative:ticket_interface\\ticket.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35E7A2BB-9766-46E8-82BD-816F5031A8F3}|TICKET_interface\\TICKET_interface.csproj|C:\\Users\\znaik\\source\\repos\\TICKET_interface\\ticket_interface\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35E7A2BB-9766-46E8-82BD-816F5031A8F3}|TICKET_interface\\TICKET_interface.csproj|solutionrelative:ticket_interface\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35E7A2BB-9766-46E8-82BD-816F5031A8F3}|TICKET_interface\\TICKET_interface.csproj|C:\\Users\\znaik\\source\\repos\\TICKET_interface\\ticket_interface\\cinematicketfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35E7A2BB-9766-46E8-82BD-816F5031A8F3}|TICKET_interface\\TICKET_interface.csproj|solutionrelative:ticket_interface\\cinematicketfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35E7A2BB-9766-46E8-82BD-816F5031A8F3}|TICKET_interface\\TICKET_interface.csproj|C:\\Users\\znaik\\source\\repos\\TICKET_interface\\ticket_interface\\tickets.sql||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{35E7A2BB-9766-46E8-82BD-816F5031A8F3}|TICKET_interface\\TICKET_interface.csproj|solutionrelative:ticket_interface\\tickets.sql||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35E7A2BB-9766-46E8-82BD-816F5031A8F3}|TICKET_interface\\TICKET_interface.csproj|C:\\Users\\znaik\\source\\repos\\TICKET_interface\\ticket_interface\\cinematicket.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35E7A2BB-9766-46E8-82BD-816F5031A8F3}|TICKET_interface\\TICKET_interface.csproj|solutionrelative:ticket_interface\\cinematicket.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35E7A2BB-9766-46E8-82BD-816F5031A8F3}|TICKET_interface\\TICKET_interface.csproj|C:\\Users\\znaik\\source\\repos\\TICKET_interface\\ticket_interface\\concertticket.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35E7A2BB-9766-46E8-82BD-816F5031A8F3}|TICKET_interface\\TICKET_interface.csproj|solutionrelative:ticket_interface\\concertticket.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35E7A2BB-9766-46E8-82BD-816F5031A8F3}|TICKET_interface\\TICKET_interface.csproj|C:\\Users\\znaik\\source\\repos\\TICKET_interface\\ticket_interface\\ticketfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35E7A2BB-9766-46E8-82BD-816F5031A8F3}|TICKET_interface\\TICKET_interface.csproj|solutionrelative:ticket_interface\\ticketfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35E7A2BB-9766-46E8-82BD-816F5031A8F3}|TICKET_interface\\TICKET_interface.csproj|C:\\Users\\znaik\\source\\repos\\TICKET_interface\\ticket_interface\\concertticketfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35E7A2BB-9766-46E8-82BD-816F5031A8F3}|TICKET_interface\\TICKET_interface.csproj|solutionrelative:ticket_interface\\concertticketfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35E7A2BB-9766-46E8-82BD-816F5031A8F3}|TICKET_interface\\TICKET_interface.csproj|C:\\Users\\znaik\\source\\repos\\TICKET_interface\\ticket_interface\\vipticketdecorator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35E7A2BB-9766-46E8-82BD-816F5031A8F3}|TICKET_interface\\TICKET_interface.csproj|solutionrelative:ticket_interface\\vipticketdecorator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\znaik\\source\\repos\\TICKET_interface\\TICKET_interface\\Program.cs",
+              "RelativeDocumentMoniker": "TICKET_interface\\Program.cs",
+              "ToolTip": "C:\\Users\\znaik\\source\\repos\\TICKET_interface\\TICKET_interface\\Program.cs",
+              "RelativeToolTip": "TICKET_interface\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-27T09:59:38.142Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Database.cs",
+              "DocumentMoniker": "C:\\Users\\znaik\\source\\repos\\TICKET_interface\\TICKET_interface\\Database.cs",
+              "RelativeDocumentMoniker": "TICKET_interface\\Database.cs",
+              "ToolTip": "C:\\Users\\znaik\\source\\repos\\TICKET_interface\\TICKET_interface\\Database.cs",
+              "RelativeToolTip": "TICKET_interface\\Database.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAswEkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-27T09:56:11.207Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "tickets.sql",
+              "DocumentMoniker": "C:\\Users\\znaik\\source\\repos\\TICKET_interface\\TICKET_interface\\tickets.sql",
+              "RelativeDocumentMoniker": "TICKET_interface\\tickets.sql",
+              "ToolTip": "C:\\Users\\znaik\\source\\repos\\TICKET_interface\\TICKET_interface\\tickets.sql",
+              "RelativeToolTip": "TICKET_interface\\tickets.sql",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-11-27T09:53:41.545Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "CinemaTicketFactory.cs",
+              "DocumentMoniker": "C:\\Users\\znaik\\source\\repos\\TICKET_interface\\TICKET_interface\\CinemaTicketFactory.cs",
+              "RelativeDocumentMoniker": "TICKET_interface\\CinemaTicketFactory.cs",
+              "ToolTip": "C:\\Users\\znaik\\source\\repos\\TICKET_interface\\TICKET_interface\\CinemaTicketFactory.cs",
+              "RelativeToolTip": "TICKET_interface\\CinemaTicketFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-26T08:41:50.207Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Form1.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\znaik\\source\\repos\\TICKET_interface\\TICKET_interface\\Form1.Designer.cs",
+              "RelativeDocumentMoniker": "TICKET_interface\\Form1.Designer.cs",
+              "ToolTip": "C:\\Users\\znaik\\source\\repos\\TICKET_interface\\TICKET_interface\\Form1.Designer.cs",
+              "RelativeToolTip": "TICKET_interface\\Form1.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-26T08:40:00.989Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\znaik\\source\\repos\\TICKET_interface\\TICKET_interface\\Form1.cs",
+              "RelativeDocumentMoniker": "TICKET_interface\\Form1.cs",
+              "ToolTip": "C:\\Users\\znaik\\source\\repos\\TICKET_interface\\TICKET_interface\\Form1.cs",
+              "RelativeToolTip": "TICKET_interface\\Form1.cs",
+              "ViewState": "AgIAACYBAAAAAAAAAAAswDgBAABNAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-26T08:34:30.602Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "BookingSystem.cs",
+              "DocumentMoniker": "C:\\Users\\znaik\\source\\repos\\TICKET_interface\\TICKET_interface\\BookingSystem.cs",
+              "RelativeDocumentMoniker": "TICKET_interface\\BookingSystem.cs",
+              "ToolTip": "C:\\Users\\znaik\\source\\repos\\TICKET_interface\\TICKET_interface\\BookingSystem.cs",
+              "RelativeToolTip": "TICKET_interface\\BookingSystem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACYAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-26T08:29:20.262Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "VipTicketDecorator.cs",
+              "DocumentMoniker": "C:\\Users\\znaik\\source\\repos\\TICKET_interface\\TICKET_interface\\VipTicketDecorator.cs",
+              "RelativeDocumentMoniker": "TICKET_interface\\VipTicketDecorator.cs",
+              "ToolTip": "C:\\Users\\znaik\\source\\repos\\TICKET_interface\\TICKET_interface\\VipTicketDecorator.cs",
+              "RelativeToolTip": "TICKET_interface\\VipTicketDecorator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-26T08:25:18.913Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ConcertTicketFactory.cs",
+              "DocumentMoniker": "C:\\Users\\znaik\\source\\repos\\TICKET_interface\\TICKET_interface\\ConcertTicketFactory.cs",
+              "RelativeDocumentMoniker": "TICKET_interface\\ConcertTicketFactory.cs",
+              "ToolTip": "C:\\Users\\znaik\\source\\repos\\TICKET_interface\\TICKET_interface\\ConcertTicketFactory.cs",
+              "RelativeToolTip": "TICKET_interface\\ConcertTicketFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-26T08:22:49.103Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "TicketFactory.cs",
+              "DocumentMoniker": "C:\\Users\\znaik\\source\\repos\\TICKET_interface\\TICKET_interface\\TicketFactory.cs",
+              "RelativeDocumentMoniker": "TICKET_interface\\TicketFactory.cs",
+              "ToolTip": "C:\\Users\\znaik\\source\\repos\\TICKET_interface\\TICKET_interface\\TicketFactory.cs",
+              "RelativeToolTip": "TICKET_interface\\TicketFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-26T08:21:02.258Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "CinemaTicket.cs",
+              "DocumentMoniker": "C:\\Users\\znaik\\source\\repos\\TICKET_interface\\TICKET_interface\\CinemaTicket.cs",
+              "RelativeDocumentMoniker": "TICKET_interface\\CinemaTicket.cs",
+              "ToolTip": "C:\\Users\\znaik\\source\\repos\\TICKET_interface\\TICKET_interface\\CinemaTicket.cs",
+              "RelativeToolTip": "TICKET_interface\\CinemaTicket.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-26T08:19:09.416Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ConcertTicket.cs",
+              "DocumentMoniker": "C:\\Users\\znaik\\source\\repos\\TICKET_interface\\TICKET_interface\\ConcertTicket.cs",
+              "RelativeDocumentMoniker": "TICKET_interface\\ConcertTicket.cs",
+              "ToolTip": "C:\\Users\\znaik\\source\\repos\\TICKET_interface\\TICKET_interface\\ConcertTicket.cs",
+              "RelativeToolTip": "TICKET_interface\\ConcertTicket.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-26T08:16:58.44Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Ticket.cs",
+              "DocumentMoniker": "C:\\Users\\znaik\\source\\repos\\TICKET_interface\\TICKET_interface\\Ticket.cs",
+              "RelativeDocumentMoniker": "TICKET_interface\\Ticket.cs",
+              "ToolTip": "C:\\Users\\znaik\\source\\repos\\TICKET_interface\\TICKET_interface\\Ticket.cs",
+              "RelativeToolTip": "TICKET_interface\\Ticket.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAQwBMAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-26T08:13:36.742Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\znaik\\source\\repos\\TICKET_interface\\TICKET_interface\\Form1.cs",
+              "RelativeDocumentMoniker": "TICKET_interface\\Form1.cs",
+              "ToolTip": "C:\\Users\\znaik\\source\\repos\\TICKET_interface\\TICKET_interface\\Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "TICKET_interface\\Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-26T08:00:55.25Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

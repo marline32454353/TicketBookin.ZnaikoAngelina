@@ -1,0 +1,13 @@
+C:\Users\znaik\source\repos\TICKET_interface\TICKET_interface\obj\Debug\TICKET_interface.csproj.AssemblyReference.cache
+C:\Users\znaik\source\repos\TICKET_interface\TICKET_interface\obj\Debug\TICKET_interface.Properties.Resources.resources
+C:\Users\znaik\source\repos\TICKET_interface\TICKET_interface\obj\Debug\TICKET_interface.csproj.GenerateResource.cache
+C:\Users\znaik\source\repos\TICKET_interface\TICKET_interface\obj\Debug\TICKET_interface.csproj.CoreCompileInputs.cache
+C:\Users\znaik\source\repos\TICKET_interface\TICKET_interface\bin\Debug\TICKET_interface.exe.config
+C:\Users\znaik\source\repos\TICKET_interface\TICKET_interface\bin\Debug\TICKET_interface.exe
+C:\Users\znaik\source\repos\TICKET_interface\TICKET_interface\bin\Debug\TICKET_interface.pdb
+C:\Users\znaik\source\repos\TICKET_interface\TICKET_interface\obj\Debug\TICKET_interface.exe
+C:\Users\znaik\source\repos\TICKET_interface\TICKET_interface\obj\Debug\TICKET_interface.pdb
+C:\Users\znaik\source\repos\TICKET_interface\TICKET_interface\obj\Debug\TICKET_interface.exe.config
+C:\Users\znaik\source\repos\TICKET_interface\TICKET_interface\bin\Debug\System.Data.SQLite.dll
+C:\Users\znaik\source\repos\TICKET_interface\TICKET_interface\bin\Debug\System.Data.SQLite.xml
+C:\Users\znaik\source\repos\TICKET_interface\TICKET_interface\obj\Debug\TICKET_i.54024256.Up2Date
